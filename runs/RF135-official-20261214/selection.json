@@ -1,0 +1,5 @@
+{
+  "checkpoint": "../RF135-cross-expert-evidence-20261214/fit/weights/unified.pt",
+  "checkpoint_sha256": "b920c80532626d4f72c092a4a4221b607b82ed9b6776a32be12f4029a6858a80",
+  "version": "RF135"
+}

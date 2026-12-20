@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.bin
+*.env
+evaluation/
+runs/**/*
+!runs/*/
+!runs/RF135-cross-expert-evidence-20261214/config.json
+!runs/RF135-official-20261214/selection.json

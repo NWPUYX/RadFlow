@@ -1,0 +1,24 @@
+{
+  "matched_protocol": "RF77-moderate-edge-coherence-20261212",
+  "thermal_panels": {
+    "rf55_confirmation": "RF75-shared-correction-20261212/panels/rf55_confirmation",
+    "rf56_fresh": "RF75-shared-correction-20261212/panels/rf56_fresh",
+    "rf39_replay": "RF75-shared-correction-20261212/panels/rf39_replay",
+    "rf36_transfer": "RF75-shared-correction-20261212/panels/rf36_transfer",
+    "rf72_restricted": "RF76-unbounded-edge-guard-20261212/panels/rf72_restricted"
+  },
+  "record_source_confusions": true,
+  "selection_splits": "RF49-class-prototypes-20261211/supervised/splits.json",
+  "selection_tolerance": 0.0025,
+  "track_prediction_changes": true,
+  "sample_cap": 64,
+  "seed": 972612,
+  "kind": "semantic_cross_expert_conditional_evidence",
+  "control": "RF133-competing-calibrated-proposals-20261214",
+  "domains": [
+    "soda",
+    "fmb"
+  ],
+  "minimum_sources": 3,
+  "minimum_pixels": 32
+}
